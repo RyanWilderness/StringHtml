@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="wilderness destinations.stringhtml.StringHtml" pluginWidget="true" needsEntityContext="true" offlineCapable="true"
+        supportedPlatform="Web"
+        xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>String Html</name>
+    <description>Execute a microflow and render the returned string as HTML or plain text</description>
+    <icon>PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjQiIHdpZHRoPSIxOCIgaGVpZ2h0PSIyNCIgcng9IjIiIHN0cm9rZT0iIzdCMkZCRSIgZmlsbD0iI0YzRUFGRiIvPjxsaW5lIHgxPSI3IiB5MT0iMTAiIHgyPSIxNyIgeTI9IjEwIiBzdHJva2U9IiM3QjJGQkUiLz48bGluZSB4MT0iNyIgeTE9IjE0IiB4Mj0iMTQiIHkyPSIxNCIgc3Ryb2tlPSIjN0IyRkJFIi8+PGxpbmUgeDE9IjciIHkxPSIxOCIgeDI9IjE2IiB5Mj0iMTgiIHN0cm9rZT0iIzdCMkZCRSIvPjxyZWN0IHg9IjIyIiB5PSIxMiIgd2lkdGg9IjgiIGhlaWdodD0iNSIgcng9IjIuNSIgZmlsbD0iIzdCMkZCRSIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iMTQuNSIgcj0iMS41IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg==</icon>
+  <properties>
+    <property key="stringAttribute" type="attribute" required="true">
+      <caption>String attribute</caption>
+      <category>Data source</category>
+      <description>Attribute that holds the string to display. The microflow should write the desired string to this attribute.</description>
+      <attributeTypes>
+        <attributeType name="String"/>
+      </attributeTypes>
+    </property>
+    <property key="microflow" type="action" required="false">
+      <caption>Microflow</caption>
+      <category>Data source</category>
+      <description>Microflow to execute on load. The microflow should populate the String attribute.</description>
+    </property>
+    <property key="renderAsHtml" type="boolean" defaultValue="false">
+      <caption>Render as HTML</caption>
+      <category>Appearance</category>
+      <description>If true, render the string as HTML. If false, render as plain text.</description>
+    </property>
+  </properties>
+</widget>
